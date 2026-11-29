@@ -124,6 +124,24 @@ onMounted(() => {
 @media (max-width: 768px) {
   .hamburger-btn {
     display: inline-flex;
+    min-width: 40px;
+    min-height: 40px;
+  }
+
+  .theme-toggle {
+    min-width: 40px;
+    min-height: 40px;
+  }
+}
+
+@media (max-width: 640px) {
+  .header-container {
+    padding: var(--space-2) var(--space-3);
+    height: 56px;
+  }
+
+  .right-section {
+    gap: var(--space-2);
   }
 }
 </style>

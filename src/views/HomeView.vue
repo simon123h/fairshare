@@ -103,7 +103,7 @@ const formatRelativeTime = (isoString: string): string => {
 }
 
 .display-title {
-  font-size: var(--font-size-3xl);
+  font-size: clamp(1.75rem, 6vw, var(--font-size-3xl));
   font-weight: var(--font-weight-bold);
   margin-bottom: var(--space-2);
   background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
@@ -213,5 +213,20 @@ const formatRelativeTime = (isoString: string): string => {
 
 .w-full {
   grid-column: 1 / -1;
+}
+
+@media (max-width: 640px) {
+  .home-view {
+    padding: var(--space-6) var(--space-3);
+    gap: var(--space-6);
+  }
+
+  .empty-dashboard {
+    padding: var(--space-6) var(--space-4);
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
 }
 </style>

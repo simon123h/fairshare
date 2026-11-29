@@ -357,15 +357,40 @@ const onDeleteExpense = (expenseId: string) => {
 }
 
 @media (max-width: 640px) {
+  .project-header {
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+
+  .project-title {
+    font-size: var(--font-size-xl);
+    word-break: break-word;
+  }
+
   .project-tabs {
     overflow-x: auto;
     padding-bottom: 2px;
     -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .project-tabs::-webkit-scrollbar {
+    display: none;
   }
   
   .tab-btn {
-    padding: var(--space-2) var(--space-4);
+    padding: var(--space-2) var(--space-3);
     font-size: var(--font-size-sm);
+    min-height: 44px;
+  }
+
+  .expenses-section {
+    padding: var(--space-3);
+  }
+
+  .section-header {
+    flex-wrap: wrap;
+    gap: var(--space-2);
   }
 }
 </style>

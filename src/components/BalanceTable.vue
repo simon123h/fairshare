@@ -162,6 +162,7 @@ const getDiffClass = (val: number) => {
 
 .table-container {
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .balances-table {
@@ -220,5 +221,18 @@ const getDiffClass = (val: number) => {
 
 .total-spent-cell {
   color: var(--color-primary-dark);
+}
+
+@media (max-width: 640px) {
+  .balance-table {
+    padding: var(--space-3);
+  }
+
+  .balances-table th,
+  .balances-table td {
+    padding: var(--space-2);
+    font-size: var(--font-size-sm);
+    white-space: nowrap;
+  }
 }
 </style>

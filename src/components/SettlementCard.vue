@@ -262,4 +262,24 @@ const formatAmount = (val: number) => {
 .description-text {
   display: none;
 }
+
+@media (max-width: 640px) {
+  .settlement-card {
+    padding: var(--space-2) var(--space-3);
+  }
+
+  .settlement-info {
+    gap: var(--space-2);
+  }
+
+  .arrow-container {
+    flex: 0 0 64px;
+  }
+
+  .settle-btn {
+    min-width: 40px;
+    min-height: 40px;
+    opacity: 0.85;
+  }
+}
 </style>
