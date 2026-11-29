@@ -15,3 +15,11 @@ app.use(router);
 app.use(i18n);
 
 app.mount('#app');
+
+if ('serviceWorker' in navigator && import.meta.env.PROD) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch((err) => {
+      console.error('Service worker registration failed:', err);
+    });
+  });
+}
