@@ -1,5 +1,7 @@
 # FairShare
 
+[![CI](https://github.com/simon123h/fairshare/actions/workflows/ci.yml/badge.svg)](https://github.com/simon123h/fairshare/actions/workflows/ci.yml)
+
 A modern web application to fairly split expenses among multiple people. Built with Vue 3 and TypeScript.
 
 ## Quick Start
