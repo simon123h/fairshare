@@ -13,13 +13,6 @@ updates:
       - "dependencies"
       - "pnpm"
     groups:
-      eslint:
-        patterns:
-          - "eslint"
-          - "@eslint/*"
-          - "eslint-*"
-          - "typescript-eslint"
-          - "@typescript-eslint/*"
       pnpm-frontend-minor-patch:
         patterns:
           - "*"
